@@ -1,1 +1,0 @@
-![Teststraat Footer](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/runner_footer.png)
