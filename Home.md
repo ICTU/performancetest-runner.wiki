@@ -1,6 +1,6 @@
 # Performancetest-runner (teststraat)
 
-This project is meant to privide a consistent set of folders, scripts and binaries needed to perform unattended on-premise performancetests. Created by Ymor consultants for ICTU/ISR Netherlands to provide a framework for performance quality control in a multi project, multi platform continuous integration development environment.
+This project is meant to privide a consistent set of folders, scripts and binaries needed to perform unattended on-premise performancetests. Created by Ymor consultants for ICTU/ISR performance quality control in a multi project, multi platform IC/CD environment.
 
 Considerations:
 
