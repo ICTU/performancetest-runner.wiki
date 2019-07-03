@@ -6,7 +6,7 @@
 * Duration of the test (Duration) is as expected for this type of test
 * The progress of the test (graph) should show that average response times (blue) are stable, errors (red) should be minimal and throughput (black) should be stable during whole test
 
-## Step 2: does the application meet the performance requirements?
+## Step 2: does the application meet the requirements?
 
 * Number of threshold violations should be 0. This number reflects the number of transactions that are mareked 'red', meaning that they exceed the maximum value of response time for that transaction. Only 90 percentile column is evaluated. All 'yellow' marked transactions are just a warning for the developer, they are not considered as violations. Report the individual transactions that violated their requirement in a ticket for development.
 
