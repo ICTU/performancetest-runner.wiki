@@ -18,7 +18,7 @@
 | ![Does application improve summary](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_summary.png) | ![Does application improve transactions](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_transactions.png) |
 | --- | --- |
 
-* Check that the number of transactions that have degraded compared to previous release (baseline) is 0. This is the sum of _red_ flags in column 'Delta', reflecting response times that are yellow or red and have degraded more than 15% compared to baseline. Green is safe, no evaluation is done on that transactions.
+* Check that the number of transactions that have degraded compared to previous release (baseline) is 0. This is the sum of _red_ flags in column 'Delta', reflecting response times that are yellow or red and have degraded more than 15% compared to baseline. Green is safe, no delta-evaluation is done on that transactions.
 
 Step 4: will the application keep being stable in the long run (endurance)?
 
