@@ -3,7 +3,7 @@
 ![Was testrun successful](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_wasrunsuccessful.png)
 
 * Fault percentage (Transactions failed) should be <10%
-* The progress of the test (graph) should show that average response times (green) are stable during the test. Also errors (red) should be minimal during whole test.
+* The progress of the test (graph) should show that average response times (blue) are stable and errors (red) should be minimal during whole test
 
 Step 2: does the application meet the performance requirements?
 
