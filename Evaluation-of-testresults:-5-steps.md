@@ -1,4 +1,5 @@
 ## Step 1: check if the testrun was succesfull
+Evaluate loadtest results called "productie"
 
 | ![Was testrun successful](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_wasrunsuccessful.png)|
 |---|
@@ -8,6 +9,7 @@
 * The progress of the test (graph) should show that average response times (blue) are stable, errors (red) should be minimal and throughput (black) should be stable during whole test
 
 ## Step 2: does the application meet the requirements?
+Evaluate loadtest results called "productie"
 
 | ![Does appliation meet requirements summary](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_violations_summary.png) | ![Does appliation meet requirements transactions](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_violations_transactions.png) |
 | --- | --- |
@@ -15,6 +17,8 @@
 * Number of threshold violations (Threshold violations) should be 0. This number reflects the number of transactions that are marked _red_ in column 'evaluated'. This means that these transactions exceed the maximum value of response time for that transaction. All _yellow_ marked transactions are just a warning for the developer, they are not considered as violations. Report the individual transactions that violated their requirement in a ticket for development.
 
 ## Step 3: did the application speed improve or degrade?
+Evaluate loadtest results called "productie"
+
 | ![Does application improve summary](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_summary.png) | ![Does application improve transactions](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_transactions.png) |
 | --- | --- |
 
@@ -26,5 +30,9 @@
 * If some transactions violate the thresholds, check when it started! In the transaction response time history, check at which point in history the violation started and thus which changes are checked in. If tests run on a daily basis, you can easily get to know the pack of changes that are checked in right before that. Check what was changed in that particular testrun, the scope of code changes between tests is limited, this will reduce the time to investigated.
 
 Step 4: will the application keep being stable in the long run (endurance)?
+Evaluate endurance testresults called "duurtest"
 
 Step 5: to what extend can the application be overloaded (stress)?
+Evaluate stresstest results called "stresstest"
+
+**Important**: this test is meant to break the application, so to not care about requirement violations for this type of test!
