@@ -1,5 +1,5 @@
 ## Step 1: check if the testrun was succesfull
-Evaluate loadtest results called "productie"
+Evaluate the lateste loadtest result called "productie"
 
 | ![Was testrun successful](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_wasrunsuccessful.png)|
 |---|
