@@ -32,7 +32,11 @@ Evaluate the lateste loadtest result called "productie"
 Step 4: will the application keep being stable in the long run (endurance)?
 Evaluate the latest endurance testresult called "duurtest"
 
+TODO
+
 Step 5: to what extend can the application be overloaded (stress)?
 Evaluate the latest stresstest result called "stresstest"
 
 **Important**: this test is meant to break the application. Many transactions will be colored red, do not care about requirement violations for this type of test!
+
+TODO
