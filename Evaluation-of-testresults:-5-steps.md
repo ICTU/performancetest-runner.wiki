@@ -1,5 +1,6 @@
 ## Step 1: check if the testrun was succesfull
 
+![Eval_wasrunsuccessful](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_wasrunsuccessful.png
 
 Step 2: does the application meet the performance requirements?
 
