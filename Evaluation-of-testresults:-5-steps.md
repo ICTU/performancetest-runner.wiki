@@ -14,11 +14,16 @@
 
 * Number of threshold violations (Threshold violations) should be 0. This number reflects the number of transactions that are marked _red_ in column 'evaluated'. This means that these transactions exceed the maximum value of response time for that transaction. All _yellow_ marked transactions are just a warning for the developer, they are not considered as violations. Report the individual transactions that violated their requirement in a ticket for development.
 
-## Step 3: did the application improve or degrade in terms of speed?
+## Step 3: did the application speed improve or degrade?
 | ![Does application improve summary](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_summary.png) | ![Does application improve transactions](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_transactions.png) |
 | --- | --- |
 
 * Check that the number of transactions that have degraded compared to previous release (baseline) is 0. This is the sum of _red_ flags in column 'Delta', reflecting response times that are yellow or red and have degraded more than 15% compared to baseline. Green is safe, no delta-evaluation is done on that transactions.
+
+| ![Does application improve trend](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_trend.png) |
+| --- |
+
+* If some transactions violate the thresholds, check when it started! In the transaction response time history, check at which point in history the violation started and thus which changes are checked in. If tests run on a daily basis, you can easily get to know the pack of changes that are checked in right before that. Check what was changed in that particular testrun, the scope of code changes between tests is limited, this will reduce the time to investigated.
 
 Step 4: will the application keep being stable in the long run (endurance)?
 
