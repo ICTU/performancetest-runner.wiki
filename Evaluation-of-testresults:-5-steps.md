@@ -1,6 +1,7 @@
 ## Step 1: check if the testrun was succesfull
 
-![Was testrun successful](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_wasrunsuccessful.png)
+| ![Was testrun successful](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_wasrunsuccessful.png)|
+|---|
 
 * Fault percentage (Transactions failed) should be <10%
 * Duration of the test (Duration) is as expected for this type of test
