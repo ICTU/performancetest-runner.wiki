@@ -1,0 +1,9 @@
+Step 1: check if the testrun was succesfull
+
+Step 2: does the application meet the performance requirements?
+
+Step 3: did the application improve or degrade in terms of speed?
+
+Step 4: will the application keep being stable in the long run (endurance)?
+
+Step 5: to what extend can the application be overloaded (stress)?
