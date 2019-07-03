@@ -35,4 +35,4 @@ Evaluate endurance testresults called "duurtest"
 Step 5: to what extend can the application be overloaded (stress)?
 Evaluate stresstest results called "stresstest"
 
-**Important**: this test is meant to break the application, so to not care about requirement violations for this type of test!
+**Important**: this test is meant to break the application. Many transactions will be colored red, do not care about requirement violations for this type of test!
