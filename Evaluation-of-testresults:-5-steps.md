@@ -1,4 +1,5 @@
-Step 1: check if the testrun was succesfull
+## Step 1: check if the testrun was succesfull
+
 
 Step 2: does the application meet the performance requirements?
 
