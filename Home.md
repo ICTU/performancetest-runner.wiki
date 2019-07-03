@@ -11,7 +11,7 @@ Considerations:
 * This set is built for and works under Windows Server 2012 R2/.NET/Cygwin
 * Preparations have been made to run under Linux in future editions (Bash + Mono/.NET-Core)
 
-[Evaluation of reports](https://github.com/ICTU/performancetest-runner/wiki/Evaluation-of-testresults:-5-steps)
+[Evaluation of testresults: 5 steps](https://github.com/ICTU/performancetest-runner/wiki/Evaluation-of-testresults:-5-steps)
 
 
 ![Teststraat Footer](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/runner_footer.png)
