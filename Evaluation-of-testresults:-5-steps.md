@@ -29,7 +29,7 @@ Evaluate the lateste loadtest result called "productie"
 
 * If some transactions violate the thresholds, check when it started! In the transaction response time history, check at which point in history the violation started and thus which changes are checked in. If tests run on a daily basis, you can easily get to know the pack of changes that are checked in right before that. Check what was changed in that particular testrun, the scope of code changes between tests is limited, this will reduce the time to investigated.
 
-## Step 4: will the application keep being stable in the long run (endurance)?
+## Step 4: will the application keep being stable (endurance)?
 Evaluate the latest endurance testresult called "duurtest"
 
 | ![Does application improve trend](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_duration_stability_norm.png) |
