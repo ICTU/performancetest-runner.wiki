@@ -4,8 +4,8 @@ Evaluate the lateste loadtest result called "productie"
 | ![Was testrun successful](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_wasrunsuccessful.png)|
 |---|
 
-* Fault percentage (Transactions failed) should be <10%
-* Duration of the test (Duration) is as expected for this type of test
+* Check if metric **Transactions failed** is <10%, which is the number of transactions that returned an HTTP error or the content check did not meet the expectations
+* Check if **Duration** (of the testrun) is as expected for this type of test
 * The progress of the test (graph) should show that average response times (blue) are stable, errors (red) should be minimal and throughput (black) should be stable during whole test
 
 ## Step 2: does the application meet the requirements?
@@ -14,7 +14,7 @@ Evaluate the lateste loadtest result called "productie"
 | ![Does appliation meet requirements summary](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_violations_summary.png) | ![Does appliation meet requirements transactions](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_violations_transactions.png) |
 | --- | --- |
 
-* Number of threshold violations (Threshold violations) should be 0. This number reflects the number of transactions that are marked _red_ in column 'evaluated'. This means that these transactions exceed the maximum value of response time for that transaction. All _yellow_ marked transactions are just a warning for the developer, they are not considered as violations. Report the individual transactions that violated their requirement in a ticket for development.
+* Check if metric **Threshold violations** is 0. This number reflects the number of transactions that are marked _red_ in column 'evaluated'. This means that the response time for this transaction exceeds the threshold. All _yellow_ marked transactions are just a warning for the developer, only red's are considered as violations. Report the individual transactions that violated their requirement in a ticket for development.
 
 ## Step 3: did the application speed improve or degrade?
 Evaluate the lateste loadtest result called "productie"
@@ -22,7 +22,7 @@ Evaluate the lateste loadtest result called "productie"
 | ![Does application improve summary](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_summary.png) | ![Does application improve transactions](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_transactions.png) |
 | --- | --- |
 
-* Check if metric **Baseline warnings** is 0. This number reflects the number of transactions that have degraded compared to previous release (baseline) is 0. This is the sum of _red_ flags in column 'Delta', reflecting response times that are yellow or red and have degraded more than 15% compared to baseline. Green is safe, no delta-evaluation is done on that transactions.
+* Check if metric **Baseline warnings** is 0. This is the sum of _red_ flags in column 'Delta'. A delta is marked as _red_ if a transaction is marked yellow or red AND have degraded more than 15% compared to the baseline. Green values are not evaluated in delta-evaluation.
 
 | ![Does application improve trend](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_trend.png) |
 | --- |
