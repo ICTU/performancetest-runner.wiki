@@ -22,7 +22,7 @@ Evaluate the lateste loadtest result called "productie"
 | ![Does application improve summary](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_summary.png) | ![Does application improve transactions](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_transactions.png) |
 | --- | --- |
 
-* Check that the number of transactions that have degraded compared to previous release (baseline) is 0. This is the sum of _red_ flags in column 'Delta', reflecting response times that are yellow or red and have degraded more than 15% compared to baseline. Green is safe, no delta-evaluation is done on that transactions.
+* Check if metric **Baseline warnings** is 0. This number reflects the number of transactions that have degraded compared to previous release (baseline) is 0. This is the sum of _red_ flags in column 'Delta', reflecting response times that are yellow or red and have degraded more than 15% compared to baseline. Green is safe, no delta-evaluation is done on that transactions.
 
 | ![Does application improve trend](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_trend.png) |
 | --- |
@@ -35,7 +35,7 @@ Evaluate the latest endurance testresult called "duurtest"
 | ![Does application improve trend](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_duration_stability_norm.png) |
 | --- |
 
-* Check if summary metric '**Trendbreak stability**' is 100% (breaks at 100% progress = does not break)
+* Check if metric **Trendbreak stability** is 100% (breaks at 100% progress = does not break)
 * Visually check if response times and throughput were stable during the full duration of the testrun.
 
 Step 5: to what extend can the application be overloaded (stress)?
