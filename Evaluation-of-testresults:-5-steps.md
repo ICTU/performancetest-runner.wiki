@@ -41,7 +41,7 @@ Evaluate the latest endurance testresult called "duurtest"
 ## Step 5: to what extend can the application be overloaded (stress)?
 Evaluate the latest stresstest result called "stresstest"
 
-**Important**: this test is meant to break the application. Many transactions will be colored red, do not care about requirement violations for this type of test!
+**Important**: This test is meant to break the application. Many transactions will be colored red, do not care about requirement violations for this type of test!
 
 | ![What is breaking point](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_stress_trendbreak.png) |
 | --- |
