@@ -32,7 +32,11 @@ Evaluate the lateste loadtest result called "productie"
 Step 4: will the application keep being stable in the long run (endurance)?
 Evaluate the latest endurance testresult called "duurtest"
 
-TODO
+| ![Does application improve trend](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_duration_stability_norm.png) |
+| --- |
+
+* Check if summary metric 'Trendbreak stability' is 100% (breaks at 100% progress = does not break)
+* Perform a visual check if response times and throughput were stable during the full duration of the testrun.
 
 Step 5: to what extend can the application be overloaded (stress)?
 Evaluate the latest stresstest result called "stresstest"
