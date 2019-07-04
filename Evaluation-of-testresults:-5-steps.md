@@ -5,7 +5,7 @@ Evaluate the lateste loadtest result called "productie"
 |---|
 
 * Check if metric **Transactions failed** is <10%, which is the number of transactions that returned an HTTP error or the content check did not meet the expectations
-* Check if **Duration** (of the testrun) is as expected for this type of test
+* Check if **Duration** (execution time of the testrun) is as expected for this type of test
 * The progress of the test (graph) should show that average response times (blue) are stable, errors (red) should be minimal and throughput (black) should be stable during whole test
 
 ## Step 2: does the application meet the requirements?
