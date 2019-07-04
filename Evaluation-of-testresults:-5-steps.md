@@ -38,7 +38,7 @@ Evaluate the latest endurance testresult called "duurtest"
 * Check if metric **Trendbreak stability** is 100% (breaks at 100% progress = does not break)
 * Visually check if response times and throughput were stable during the full duration of the testrun
 
-## Step 5: to what extend can the application be overloaded (stress)?
+## Step 5: can the application be overloaded (stress)?
 Evaluate the latest stresstest result called "stresstest"
 
 **Important**: This test is meant to create an overload situation. Many transactions will be marked as red which is normal for this stress test. Do not care about requirement violations for this type of test!
