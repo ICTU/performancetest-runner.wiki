@@ -41,7 +41,7 @@ Evaluate the latest endurance testresult called "duurtest"
 ## Step 5: to what level can the application be overloaded (stress)?
 Evaluate the latest stresstest result called "stresstest"
 
-**Important**: This test is meant to create an overload situation. Many transactions will be marked as red which is normal for this stress test. Do not care about requirement violations for this type of test!
+**Important**: This test is meant to create an overload situation. During a stresstest, the application will reach a state of overload. Response times and error rates will increase and throughput will drop. This test is built to detect just that breaking point. Many response times will be violating their thresholds and be marked as _red_ which is normal for a stress test. Do not care about requirement violations for this type of test!
 
 | ![What is breaking point](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_stress_trendbreak.png) |
 | --- |
