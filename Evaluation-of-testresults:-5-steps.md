@@ -46,7 +46,7 @@ Evaluate the latest stresstest result called "stresstest"
 | ![What is breaking point](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_stress_trendbreak.png) |
 | --- |
 
-* Check if metric **Trendbreak ramp-up** is acceptable. This metric reflects the percentage of max stress load at which the application 'breaks'. Max stress load in this test is usually 2x, 5x or 10x the load used for the loadtest (productie). So if trendbreak is 50% and max stress load is 5x production load, the application is able to handle up to 50%x5=2,5x normal production load. The team can determine if this margin is enough for the test environment
-* Visually check if the trendbreak metric is right, in some cases the algorythm used to calculate the trendbreak metric does not draw the right conclusion
-* Check if the trendbreak metric is stable over previous tests, use the trend graph for this. If trendbreak ramp-up is decreasing over time, this means that the maximum load your application can handle is decreasing. Your team should be alerted if margins are getting critical
+* Check if metric **Trendbreak scalability** is acceptable. This metric reflects the percentage of max stress load at which the application 'breaks'. Max stress load in this test is usually 2x, 5x or 10x the load used for the loadtest (productie). So if the breakpoint is 50% and max stress load is 5x production load, the application is able to handle up to 50%x5=2,5x 'production' load level. The team can determine if this margin is enough for the test environment
+* Visually check if the metric number reflects the test outcome, in some cases the algorythm used to calculate the metric does not draw the right conclusion
+* Check if the trendbreak metric is stable over previous tests, use the trend graph for this. If trendbreak scalability is decreasing over time, this means that the maximum load your application can handle is decreasing. Your team should be alerted if margins are getting critical
 * Please consider that maintenance jobs of any kind running simultaniously on the same hardware could impact this test
