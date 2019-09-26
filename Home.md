@@ -4,12 +4,12 @@ This project is meant to privide a consistent set of folders, scripts and binari
 
 Considerations:
 
-* All binaries are included (except for 3rd party tools), no compiling is needed for a testrun to work
-* 3Rd party tools are left out (Loadgenerator, JRE, .NET, Cygwin...)
-* Configuration is left out to guarantee security standards and privacy of the projects involved
+* All binaries are included, external sources referenced, no compiling is needed for a testrun to work
+* 3Rd party tools are not included (Loadgenerator, JRE, .NET, bash/cygwin...)
+* Configuration is templated
 * Documentation is included with guidance on configuration aspects
-* This set is built for and works under Windows Server 2012 R2/.NET/Cygwin
-* Preparations have been made to run under Linux in future editions (Bash + Mono/.NET-Core)
+* This set is built for and works under Windows Server 2012 R2/.NETCore/Cygwin
+* Preparations have been made to run under Linux in future editions
 
 [Evaluation of a testresult sheet in 5 steps](https://github.com/ICTU/performancetest-runner/wiki/Evaluation-of-testresults:-5-steps)
 
