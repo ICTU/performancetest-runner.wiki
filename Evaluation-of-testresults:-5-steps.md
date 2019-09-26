@@ -41,7 +41,7 @@ Evaluate the latest endurance testresult called "duurtest"
 ## Step 5: to what level can the application be overloaded (stress)?
 Evaluate the latest stresstest result called "stresstest"
 
-**Important**: This test is meant to create an overload situation. During a stresstest, the application will reach a state of panic, response times and error rates will rise as a result. Do not care about requirement violations for this type of test!
+**Important**: This test is meant to create an overload situation. During a stresstest, the application will reach a state of panic, response times and error rates will rise as a result. Do not care about requirement violations and baseline warnings for this type of test, just concentrate on the breaking point
 
 | ![What is breaking point](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_stress_trendbreak.png) |
 | --- |
