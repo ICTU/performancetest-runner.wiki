@@ -14,7 +14,7 @@ Evaluate the lateste loadtest result called "productie"
 | ![Does appliation meet requirements summary](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_violations_summary.png) | ![Does appliation meet requirements transactions](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_violations_transactions.png) |
 | --- | --- |
 
-* Check if metric **Threshold violations** is 0. This number reflects the number of transactions that exceed the threshold, they are marked _red_ in column 'evaluated'. All _yellow_ marked transactions are just a warning for the developer, only red's are considered as violations. Report the individual transactions that violated their requirement in a ticket for development
+* Check if metric **Threshold violations** is 0. This number reflects the number of transactions that exceed the threshold, they are marked _red_ in column 'evaluated'. All _yellow_ marked transactions are just a warning for the developer, only red's are considered as violations. Report to developers the individual transactions that violated their requirement
 
 ## Step 3: did the application speed improve or degrade?
 Evaluate the lateste loadtest result called "productie"
