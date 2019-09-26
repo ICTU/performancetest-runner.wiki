@@ -4,7 +4,7 @@ This project is meant to privide a consistent set of folders, scripts and binari
 
 Considerations:
 
-* All binaries are included, external sources referenced, no compiling is needed for a testrun to work
+* All binaries are included, external sources referenced, no need to compile source code
 * 3Rd party tools are not included (Loadgenerator, JRE, .NET, bash/cygwin...)
 * Configuration is templated
 * Documentation is included with guidance on configuration aspects
