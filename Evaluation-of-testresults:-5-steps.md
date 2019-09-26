@@ -22,7 +22,7 @@ Evaluate the lateste loadtest result called "productie"
 | ![Does application improve summary](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_summary.png) | ![Does application improve transactions](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_transactions.png) |
 | --- | --- |
 
-* Check if metric **Baseline warnings** is 0. This is the sum of _red_ flags in column 'Delta'. A delta is marked as _red_ if a transaction is marked yellow or red AND has degraded more than 15% compared to the baseline. Green values are not evaluated in delta-evaluation
+* Check if metric **Baseline warnings** is 0. This is the the number of transactions that degraded in performance more than 15% compared to the baseline. Such response times are marked _red_ in column 'Delta'. Only transactions that are yellow or red are evalued in the baseline delta comparison
 
 | ![Does application improve trend](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/eval_degrade_trend.png) |
 | --- |
