@@ -3,7 +3,8 @@
 ### Trendbreak 'scalability' % (stress testing)
 This metric tells at what percentage of the total duration of the stresstest the application breaks due to overloading. The breaking point should be compared to previous tests. If this metric declines, the margins are decreasing. This measure should be <100%, so the stresstest schould exceed max capacity. Only applies to stress testing.
 
-<picture>
+| ![Trendbreak Scalability](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/metric_trendbreak_scalability.png)|
+|---|
 
 **Algorithm**
 
@@ -20,7 +21,8 @@ This algorythm does not work well for all appllications:
 ### Trendbreak 'stability' % (endurance testing)
 At which percentage of the duration of the test, a trendbreak is noticeable. Applicable for endurance testing where the application should behave stable from start until the end of the test. If the application starts generating faults or high response times, the percentage of the duration at which the trendbreak occurs is reported. 100%=stable, 75%=breaks at 75% of planned duration. Only applies to endurance testing.
 
-<picture>
+| ![Trendbreak Stability](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/metric_trendbreak_stability.png)|
+|---|
 
 **Algorithm**
 
