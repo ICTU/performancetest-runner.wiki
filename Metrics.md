@@ -6,9 +6,10 @@ This metric tells at what percentage of the total duration of the stresstest the
 <picture>
 
 **Algorithm**
+
 The average thoughput of the last 10 intervals are used to calculate the next expected value. The throughput that is actually measured should be higher than the expected value - 5x delta. Delta is the difference between the last measured and next expected value. The metric value is the number of users at which the breakpoint was reached, compared to the max number of users the tests is targeted for at 100%.
 
-### **Use**
+**Use**
 This measure should be compared to the previous test that was executed. If the scalability test % is decreasing, your margin until overload is decreasing. At decrease of scalability % an alert should be generated.
 This algorythm does not work well for all appllications:
 * Applications that use buffers to handle overload situations
