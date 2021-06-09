@@ -24,11 +24,9 @@ At which percentage of the duration of the test, a trendbreak is noticeable. App
 |---|
 
 **Algorithm**
-
 Evaluating the average response times and errors of the last 5 intervals, the next expected values shoud be within 25% range + or – of the historical average. When the measured values exceed this range, the trend is considered broken.
 
 **Use**
-
 This measure is meant to monitor if an application will continue running stable during an x hour endurance test (duurtest). The Trendbreak 'stability' measure should be 100%. If response times or error rates rise this algorythm will put a percentage of the test this anomaly or break was detected. If the stability shows a trendbreak at or after 10% of the test, the Trendbreak 'stability' will show 10%. This measure should always be 100%.
 
 This algorythm does not work well for all appllications or situations:
