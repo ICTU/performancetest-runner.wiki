@@ -16,6 +16,7 @@ This algorythm does not work well for all appllications:
 * Applications that use buffers to handle overload situations
 * Tests that generate huge fluctuations in troughput
 
+
 ### Trendbreak 'stability' % (endurance testing)
 At which percentage of the duration of the test, a trendbreak is noticeable. Applicable for endurance testing where the application should behave stable from start until the end of the test. If the application starts generating faults or high response times, the percentage of the duration at which the trendbreak occurs is reported. 100%=stable, 75%=breaks at 75% of planned duration. Only applies to endurance testing.
 
