@@ -16,7 +16,7 @@ This algorythm does not work well for:
 * Applications that use buffers to handle overload situations, they are designed to never break
 * Tests that generate huge fluctuations in troughput or average response times, the algorythm will trigger too soon
 
-### Breaking point endurance % - evaluation of endurace or stability tests
+### Breaking point endurance (%) - evaluation of endurace or stability tests
 The percentage of the progress of the test a trendbreak is noticeable. If the application starts generating faults or high response times, the percentage of the duration at which the trendbreak occurs is reported. 100%=stable, 75%=breaks at 75% of planned duration. Evaluate this metric only for endurance testing. If this metric is less than 100%, usually some resource is exhausted during the test (memory, storage, ...).
 
 | ![Trendbreak Stability](https://github.com/ICTU/performancetest-runner/blob/master/01_Teststraat/documents/images/metric_trendbreak_stability.png)|
