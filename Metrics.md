@@ -3,7 +3,7 @@
 #### Productie (load test) -> monitor response times
 * Response times, use column 'evaluated' which is a percentile with extreme spikes filtered out
 * Threshold violations: how many transactions exceed their requirement
-* Average of 90 percentiles: keep an eye on the trend
+* Response time grand averages (avg of avg, avg of 90 percentile): keep an eye on the trend over last x tests
 
 #### Stresstest -> monitor breaking point
 * Breaking point stress: be alerted if the breaking point declines, meaning the application is less capable of handling load peaks
