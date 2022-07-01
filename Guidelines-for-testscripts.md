@@ -16,5 +16,5 @@ workload components will be enabled/disabled automatically depending on the load
 
 ## General
 
-**Response times**
+**Fast response times**
 When dealing with an application with fast response times (eg around 100ms) be prepared to see response times fluctuate more due to virtualization and environmental noise. Possible solution is to cluster transactions into transaction controllers with clusters of transactions under it.
