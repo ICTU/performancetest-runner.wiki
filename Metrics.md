@@ -1,16 +1,16 @@
 ## Which metrics to use for which test type
 
-### Productie (load test) -> monitor response times
+#### Productie (load test) -> monitor response times
 * Response times, use column 'evaluated' which is a percentile with extreme spikes filtered out
 * Threshold violations: how many transactions exceed their requirement
 * Average of 90 percentiles: keep an eye on the trend
 
-### Stresstest -> monitor breaking point
+#### Stresstest -> monitor breaking point
 * Breaking point stress: be alerted if the breaking point declines, meaning the application is less capable of handling load peaks
 The breaking point stress should show 'enough' margin compared to normal production load
 Don't mind the response times in this test, they are a result of application choaking in load when resources are exhausted
 
-### Duurtest (endurance test) -> monitor breaking point
+#### Duurtest (endurance test) -> monitor breaking point
 * Breaking point endurance, should be 0% meaning the test should run flawlessly without hiccups
 Don't mind the response times in this test
 
