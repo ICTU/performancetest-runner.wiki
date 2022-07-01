@@ -6,10 +6,11 @@
 * Response time grand averages (avg of avg, avg of 90 percentile): keep an eye on the trend over last x tests
 
 #### Stresstest -> monitor breaking point
-* Breaking point stress: be alerted if the breaking point declines, meaning the application is less capable of handling load peaks
+* Breaking point stress: watch trend over testss to see the breaking point rise or decline. Decline means the application is becoming less capable of handling peak load
 
-The breaking point stress should show 'enough' margin compared to normal production load
-Don't mind the response times in this test, they are a result of application choaking in load when resources are exhausted
+See to it that the application has enough margin between normal production load level and breaking point.
+
+Don't mind the response times in this test, they are a result of application choaking under heavy load when resources are exhausted
 
 #### Duurtest (endurance test) -> monitor breaking point
 * Breaking point endurance, should be 0% meaning the test should run flawlessly without hiccups
