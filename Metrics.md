@@ -6,7 +6,7 @@
 * Response time grand averages (avg of avg, avg of 90 percentile): keep an eye on the trend over last x tests
 
 #### Stresstest -> monitor breaking point
-* Breaking point stress: watch trend over testss to see the breaking point rise or decline. Decline means the application is becoming less capable of handling peak load
+* Breaking point stress: watch trend over tests to see the breaking point rise or decline. Decline means the application is becoming less capable of handling peak load
 
 Don't mind the response times in this test. See to it that the application has 'enough' margin between normal production load level and breaking point.
 
