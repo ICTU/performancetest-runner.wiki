@@ -14,7 +14,7 @@ workload components will be enabled/disabled automatically depending on the load
 * endurance: be sure to configure a duration that is long enough to see stability problems if any exist, no minimum, typically runs 6 hours
 * validation: be sure to configure the script in such a way that the Validation test is short and touches all transactions once. This test is used as pre-test that executes before each normal test (load, stress, duration) to ensure the application is up and the script matches the application version.
 
-**Other effects**
+**General**
 
 Response times
 When dealing with an application with fast response times (eg around 100ms) be prepared to see response times fluctuate more due to virtualization and environmental noise. Possible solution is to cluster transactions into transaction controllers with clusters of transactions under it.
