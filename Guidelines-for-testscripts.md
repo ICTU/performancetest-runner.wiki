@@ -2,7 +2,7 @@ For the performance test automation to work properly, be sure to implement some 
 
 ## Script
 * transactions that are reported on should have at least a number/sring pattern in it: <number><number><underscore> (0001_login, BSM_01_login)
-* load parameters should be configured in a 'user defined variables' component, named WORKLOAD_<workload name> for. we execute productie, duurtest, stresstest. So WORKLOAD_productie would be a valid variable set component name
+* load parameters should be configured in a 'user defined variables' component, named WORKLOAD_<workload name> for. we execute productie, duurtest, stresstest. So WORKLOAD_productie would be a valid name. For specific test patterns also free format names can be used, eg: WORKLOAD_christmas
 * be sure to define an extra load level called 'Verificatie' for pre-test check (WORKLOAD_Verificatie)
 workload components will be enabled/disabled automatically depending on the load level that is executed
 * transaction controllers are supported, be sure to disable 'Generate parent sample'. This option is due to removal from the component.
