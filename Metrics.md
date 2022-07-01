@@ -11,7 +11,7 @@
 Don't mind the response times in this test. See to it that the application has 'enough' margin between normal production load level and breaking point.
 
 #### Duurtest (endurance test) -> monitor breaking point
-* Breaking point endurance, should be 0% meaning the test should run flawlessly without hiccups
+* Breaking point endurance, should be 0% meaning the test runs flawlessly without hiccups (depending on the application)
 
 Don't mind the response times in this test
 
