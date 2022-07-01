@@ -8,9 +8,7 @@
 #### Stresstest -> monitor breaking point
 * Breaking point stress: watch trend over testss to see the breaking point rise or decline. Decline means the application is becoming less capable of handling peak load
 
-See to it that the application has enough margin between normal production load level and breaking point.
-
-Don't mind the response times in this test, they are a result of application choaking under heavy load when resources are exhausted
+Don't mind the response times in this test. See to it that the application has 'enough' margin between normal production load level and breaking point.
 
 #### Duurtest (endurance test) -> monitor breaking point
 * Breaking point endurance, should be 0% meaning the test should run flawlessly without hiccups
