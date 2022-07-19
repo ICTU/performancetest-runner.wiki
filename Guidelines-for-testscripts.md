@@ -1,7 +1,7 @@
 For the performance test automation to work properly, be sure to implement some basic guidelines.
 
 ## Script
-* transactions that are reported on should have at least a number/sring pattern in it: <number><number><underscore> (0001_login, BSM_01_login)
+* transactions that are reported on should have at least a number/string pattern in it: <number><number><underscore> (0001_login, BSM_01_login)
 * load parameters should be configured in a 'user defined variables' component, named WORKLOAD_<workload name> for. we execute productie, duurtest, stresstest. So WORKLOAD_productie would be a valid name. For specific test patterns or load levels also free format names can be used, eg: WORKLOAD_christmas
 * be sure to define an extra load level called 'Verificatie' for pre-test check (WORKLOAD_Verificatie)
 workload components will be enabled/disabled automatically depending on the load level that is executed
