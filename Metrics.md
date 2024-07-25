@@ -42,7 +42,7 @@ The percentage of the progress of the test where a trendbreak is noticeable. If 
 **Algorithm**
 Evaluating the average response times and errors of the last 5 intervals, the next expected values shoud be within 25% range + or – of the historical average. When the measured values exceed this range, the trend is considered broken.
 
-NEW: Evaluating the average response times and errors of the last 5 intervals, the next interval average should be within the historical range, allowing for 50% of the historical variation as overshoot positive or negative. This ensures the bandwidth to adapt to the test pattern implemented AND diverge/converge within limits.
+NEW: Evaluating the average throughput (number of transactions) and errors of the last 5 intervals the next interval average should be within the historical range, allowing for 50% margin positive or negative. So the trend will be considered broken as soon as the historical bandwith is exceeded. The 50% margin allows for variation in bandwith.
 
 **Use**
 This measure is meant to monitor if an application will continue running stable during an x hour endurance test (duurtest). The Trendbreak 'stability' measure should be 100%. If response times or error rates rise this algorythm will put a percentage of the test this anomaly or break was detected. If the stability shows a trendbreak at or after 10% of the test, the Trendbreak 'stability' will show 10%. This measure should always be 100%.
